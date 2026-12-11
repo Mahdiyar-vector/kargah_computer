@@ -80,13 +80,13 @@ def main():
             print(f"{key} -> {func.__name__}")
         choice = input("Your choice: ")
         if choice == "0":
-            print("👋 Goodbye!")
+            print("Goodbye!👋 ")
             break
         action = actions.get(choice)
         if action:
             action()
         else:
-            print("❌ Invalid option.")
+            print("Invalid option.❌ ")
 
 
 if __name__ == "__main__":
